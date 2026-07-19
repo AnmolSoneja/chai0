@@ -21,7 +21,7 @@ export function HomeBackground({ className }: { className?: string }) {
         }}
       />
 
-      <div className="absolute -top-32 left-1/2 size-[520px] -translate-x-1/2 rounded-full bg-primary/15 blur-3xl dark:bg-primary/25" />
+      <div className="absolute -top-32 left-1/2 size-130 -translate-x-1/2 rounded-full bg-primary/15 blur-3xl dark:bg-primary/25" />
       <div className="absolute top-1/3 -left-24 size-80 rounded-full bg-primary/10 blur-3xl dark:bg-primary/20" />
       <div className="absolute bottom-0 right-0 size-96 translate-x-1/4 translate-y-1/4 rounded-full bg-primary/10 blur-3xl dark:bg-primary/15" />
 
