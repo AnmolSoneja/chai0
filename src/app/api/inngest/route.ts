@@ -6,3 +6,6 @@ export const { GET, POST, PUT } = serve({
   client: inngest,
   functions: [processTask],
 });
+
+//npx prisma migrate dev
+//npx prisma generate
